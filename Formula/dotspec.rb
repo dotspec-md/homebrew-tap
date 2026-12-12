@@ -1,8 +1,8 @@
 class Dotspec < Formula
   desc "Write, check, and build software requirements in Markdown"
   homepage "https://github.com/dotspec-md/dotspec"
-  url "https://github.com/dotspec-md/dotspec.git", tag: "v0.1.0-alpha.6", revision: "cf00f329585932b344ad4a4e9c0d0a5058031410"
-  version "0.1.0-alpha.6"
+  url "https://github.com/dotspec-md/dotspec.git", tag: "v0.1.0-alpha.7", revision: "aea8448b01d0a886b600d2152f61de506ff00ba2"
+  version "0.1.0-alpha.7"
   license "MIT"
   head "https://github.com/dotspec-md/dotspec.git", branch: "main"
 

@@ -14,6 +14,7 @@ class Dotspec < Formula
     release_version = build.head? ? "dev" : version.to_s
     ldflags = %W[
       -s -w
+      -X github.com/dotspec-md/dotspec/internal/cli.distribution=homebrew
       -X github.com/dotspec-md/dotspec/internal/cli.version=#{release_version}
       -X github.com/dotspec-md/dotspec/internal/cli.commit=#{revision}
     ]

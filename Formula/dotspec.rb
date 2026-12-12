@@ -1,8 +1,8 @@
 class Dotspec < Formula
   desc "Write, check, and build software requirements in Markdown"
   homepage "https://github.com/dotspec-md/dotspec"
-  url "https://github.com/dotspec-md/dotspec.git", tag: "v0.1.0-alpha.5", revision: "6a15b21881d85dfb6f07dc1718446f4ac195b7dd"
-  version "0.1.0-alpha.5"
+  url "https://github.com/dotspec-md/dotspec.git", tag: "v0.1.0-alpha.6", revision: "cf00f329585932b344ad4a4e9c0d0a5058031410"
+  version "0.1.0-alpha.6"
   license "MIT"
   head "https://github.com/dotspec-md/dotspec.git", branch: "main"
 
@@ -19,7 +19,7 @@ class Dotspec < Formula
       -X github.com/dotspec-md/dotspec/internal/cli.commit=#{revision}
     ]
     system "go", "build", *std_go_args(ldflags:), "."
-    (man1/"dotspec.1").write Utils.safe_popen_read(bin/"dotspec", "man")
+    (man1/"dotspec.1").write Utils.safe_popen_read("go", "run", "./scripts/generate-man")
   end
 
   test do
